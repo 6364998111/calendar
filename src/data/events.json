@@ -1,0 +1,93 @@
+[
+  {
+    "date": "2025-12-18",
+    "startTime": "09:00",
+    "endTime": "09:30",
+    "title": "Daily Standup",
+    "color": "#22c55e"
+  },
+  {
+    "date": "2025-12-18",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "title": "Weekly Sync",
+    "color": "#3b82f6"
+  },
+  {
+    "date": "2025-12-20",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "title": "Client Call",
+    "color": "#f97316"
+  },
+  {
+    "date": "2025-12-19",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "title": "Team Planning",
+    "color": "#0ea5e9"
+  },
+  {
+    "date": "2025-12-19",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "title": "Code Review",
+    "color": "#6366f1"
+  },
+  {
+    "date": "2025-12-21",
+    "startTime": "09:30",
+    "endTime": "10:30",
+    "title": "Design Discussion",
+    "color": "#14b8a6"
+  },
+  {
+    "date": "2025-12-21",
+    "startTime": "13:00",
+    "endTime": "14:00",
+    "title": "Database Sync",
+    "color": "#22c55e"
+  },
+  {
+    "date": "2025-12-23",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "title": "Sprint Demo",
+    "color": "#a855f7"
+  },
+  {
+    "date": "2025-12-23",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "title": "Release Meeting",
+    "color": "#f97316"
+  },
+  {
+    "date": "2025-12-24",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "title": "Bug Triage",
+    "color": "#ef4444"
+  },
+  {
+    "date": "2025-12-26",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "title": "Client Presentation",
+    "color": "#3b82f6"
+  },
+  {
+    "date": "2025-12-27",
+    "startTime": "10:00",
+    "endTime": "11:30",
+    "title": "Tech Talk",
+    "color": "#10b981"
+  },
+  {
+    "date": "2025-12-28",
+    "startTime": "12:00",
+    "endTime": "13:00",
+    "title": "Year End Review",
+    "color": "#eab308"
+  }
+]
